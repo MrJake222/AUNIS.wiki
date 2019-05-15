@@ -25,7 +25,7 @@ Stargate address consists of:
 * 1 cross-dimension symbol
 * Point of origin(dialed on the **DHD**)
 
-To open Stargate's GUI you'll need *[Ancient Analyzer](../AncientAnalyzer)*.
+To open Stargate's GUI you'll need [Ancient Analyzer](../Ancient-Analyzer).
 Just right-click on the base block with it.
 
 # GUI
@@ -35,7 +35,7 @@ The GUI consists of two main parts:
 * The address part
 * The power part
 
-In the first part, the address is shown(duh). Without a **Stargate Glyph Upgrade** you're going to see 6 symbols. If the upgrade was installed it'll show 7 symbols. ***This is required for cross-dimensional travel.*** See *[DHD](#DHD)* part.<br><br>
+In the first part, the address is shown(duh). Without a **Stargate Glyph Upgrade** you're going to see 6 symbols. If the upgrade was installed it'll show 7 symbols. ***This is required for cross-dimensional travel.*** See [DHD](../DHD) page.<br><br>
 
 Make a screenshot of this screen, as you'll need it later to dial that gate. Or sketch it, if you're brave enough.
 
@@ -48,7 +48,7 @@ Currently, there is only one viable option, The DHD.
 
 So now, go craft it. Then, place it within 10 block horizontal and 2 block vertical radius around the formed gate's base block(Configurable).
 
-More info on [DHD](DHD) page.
+More info on [DHD](../DHD) page.
 > My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
 
 
