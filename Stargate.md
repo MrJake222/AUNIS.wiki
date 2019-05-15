@@ -12,8 +12,6 @@ They can teleport you, your items and items thrown at it.
 They must be built as shown:
 [[images/stargate_pattern.png]]
 
-> Images coming soon
-
 ## Merging
 When the Stargate is built properly, proper model is being rendered instead of plain blocks. Now, You'll need to read It's address.
 
