@@ -1,0 +1,14 @@
+# Ancient Analyzer
+
+> ![Ancient analyzer item](images/analyzer_ancient.png)
+> Ancient analyzer in-game
+
+**Ancient analyzer** is used to read various parameters from all of ancient tech devices
+
+## Usage
+Just right-click on piece of tech that you want to read/write parameters to
+
+What you can do with it:
+* Read Stargate address (**[Stargate](Stargate)**)
+* Set Transport Rings address (**[Transport Rings](../TransportRings)**)
+
