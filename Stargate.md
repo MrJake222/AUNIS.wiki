@@ -10,10 +10,14 @@ They can teleport you, your items and items thrown at it.
 * 1 *Stargate Base Block*
 
 They must be built as shown:
-[[images/stargate_pattern.png]]
+> [[images/stargate_pattern.png]]
+> Replace grass block with *Stargate Base Block*
 
 ## Merging
-When the Stargate is built properly, proper model is being rendered instead of plain blocks. Now, You'll need to read It's address.
+When the Stargate is built properly, proper model is being rendered instead of plain blocks. 
+> [[images/stargate_merged.png]]
+<br>
+Now, You'll need to read It's address.
 
 ## Stargate addressing system
 Stargate address consists of:
@@ -21,7 +25,32 @@ Stargate address consists of:
 * 1 cross-dimension symbol
 * Point of origin(dialed on the **DHD**)
 
-> To be finished...
+To open Stargate's GUI you'll need *[Ancient Analyzer](../AncientAnalyzer)*.
+Just right-click on the base block with it.
+
+# GUI
+> [[images/stargate_gui.png]]
+
+The GUI consists of two main parts:
+* The address part
+* The power part
+
+In the first part, the address is shown(duh). Without a **Stargate Glyph Upgrade** you're going to see 6 symbols. If the upgrade was installed it'll show 7 symbols. ***This is required for cross-dimensional travel.*** See *[DHD](#DHD)* part.<br><br>
+
+Make a screenshot of this screen, as you'll need it later to dial that gate. Or sketch it, if you're brave enough.
+
+*Names are here only for reference. They serve no real purpose when dialing.*
+> I'm thinking about making an Address Book item where you can store all your addresses. I'm not sure if this kind of rendering is possible with current forge. If it's possible, it will probably be the first feature I'm going to implement in the near-future.
+
+# Operating the gate
+Currently, there is only one viable option, The DHD.
+> [[images/dhd.png]]
+
+So now, go craft it. Then, place it within 10 block horizontal and 2 block vertical radius around the formed gate's base block(Configurable).
+
+More info on [DHD](DHD) page.
+> My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
+
 
 
 
