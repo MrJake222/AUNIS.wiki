@@ -51,6 +51,24 @@ So now, go craft it. Then, place it within 10 block horizontal and 2 block verti
 More info on [DHD](Dial-Home-Device-(DHD)) page.
 > My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
 
+## Power draw
+> [[images/stargate_capacity.png]]
+> Giant capacitor, eh?<br>
+> Indeed.
+
+There are two ways of powering the Stargate:
+* Internal gate buffer
+* DHD Control Crystal
+
+The gate itself can hold as much as 15 milion RF. This buffer can be charged by pluging ForgeEnergy-compatible cable at the base block of the Stargate. 
+
+The other method involves DHD and charged control crystal, see [DHD](Dial-Home-Device-(DHD)). The gate will draw power from crystal's buffer. Convenient for off-world gates.
+
+Buffers are selected based of which buffer can handle required amount of energy, but the gate's buffer comes first.
+
+### Maths behind energy draw
+> To be reworked<br>
+
 ## Upgrades
 ### Stargate Glyph Upgrade
 If you want to be able to make cross-dimensional dials, you'll need some half-ascended O'Neill's magic. Jk you just need **Stargate Glyph Upgrade**. Insert it from the top of the base block on merged gate. Then right-click with the [Ancient Analyzer](Ancient-Analyzer) as usuall.<br><br>
