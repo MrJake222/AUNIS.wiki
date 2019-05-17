@@ -25,20 +25,21 @@ Matter now is swapped between the two platforms(Items, mobs and blocks).
 ## Transport Rings Controller
 > [[images/transportrings_controller.jpg]]
 > Goa'uld variant - the only one available now
+
 When the controller is placed in the world it links itself to the *Transport Rings Block* in 10 block radius(configurable)
 
 ## Setting the address
 You can operate up to 6 rings on one grid. This limit is enforced by number buttons available on the controller. The address can be set by clicking with [Ancient Analyzer](Ancient-Analyzer) either on linked controller or the block itself.
 
 ## GUI
-> [[images/transportrings_gui.jpg]]
+> [[images/transportrings_gui.jpg]]<br>
 > Colorful!
 
 The GUI is used to set address and name for current ring platform. It checks for duplicates and registers itself within found platforms. If you put the platform in the grid(by settings it's address), other platforms should appear below. Now, go ahead and dial it!
 
 ## Dialing
-> [[images/transportrings_controller_addresses.jpg]]
-> The order of addressing
+> <img src="../images/transportrings_controller_addresses.jpg" width="50%"><br>
+> The order of buttons
 
 You just need to right-click the controller pointing the crosshair at the right address.
 
