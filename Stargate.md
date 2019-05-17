@@ -47,7 +47,13 @@ Currently, there is only one viable option, The DHD.
 
 So now, go craft it. Then, place it within 10 block horizontal and 2 block vertical radius around the formed gate's base block(Configurable).
 
-More info on [DHD](Dial-Home-Device-(DHD)) page.
+Dialing procedure is described on the [DHD](Dial-Home-Device-(DHD)) page.
+
+When you finally hit this Bright Red Button and the horizon stabilizes itself, you will be ready to explore the unknown.
+
+> [[images/stargate_open.jpg]]<br>
+> Kawoosh!
+
 > My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
 
 ## Power draw
