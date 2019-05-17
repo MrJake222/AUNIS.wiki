@@ -1,6 +1,6 @@
 # Ancient Analyzer
 
-> ![Ancient analyzer item](images/analyzer_ancient.png)
+> ![Ancient analyzer item](images/analyzer_ancient64.png)<br>
 > Ancient analyzer in-game
 
 **Ancient analyzer** is used to read various parameters from all of ancient tech devices
