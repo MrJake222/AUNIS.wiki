@@ -38,7 +38,7 @@ You can operate up to 6 rings on one grid. This limit is enforced by number butt
 The GUI is used to set address and name for current ring platform. It checks for duplicates and registers itself within found platforms. If you put the platform in the grid(by settings it's address), other platforms should appear below. Now, go ahead and dial it!
 
 ## Dialing
-> <img src="../images/transportrings_controller_addresses.jpg" width="50%"><br>
+> <img src="images/transportrings_controller_addresses.jpg" width="50%"><br>
 > The order of buttons
 
 You just need to right-click the controller pointing the crosshair at the right address.
