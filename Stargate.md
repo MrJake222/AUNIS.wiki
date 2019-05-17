@@ -10,12 +10,12 @@ They can teleport you, your items and items thrown at it.
 * 1 *Stargate Base Block*
 
 They must be built as shown:
-> [[images/stargate_pattern.png]]
+> [[images/stargate_pattern.jpg]]
 > Replace grass block with *Stargate Base Block*
 
 ## Merging
 When the Stargate is built properly, proper model is being rendered instead of plain blocks. 
-> [[images/stargate_merged.png]]
+> [[images/stargate_merged.jpg]]
 <br>
 Now, You'll need to read It's address.
 
@@ -25,11 +25,10 @@ Stargate address consists of:
 * 1 cross-dimension symbol
 * Point of origin(dialed on the **DHD**)
 
-To open Stargate's GUI you'll need [Ancient Analyzer](Ancient-Analyzer).
-Just right-click on the base block with it.
+To open Stargate's GUI just right-click the base block with [Ancient Analyzer](Ancient-Analyzer).
 
 ## GUI
-> [[images/stargate_gui.png]]
+> [[images/stargate_gui.jpg]]
 
 The GUI consists of two main parts:
 * The address part
@@ -44,7 +43,7 @@ Make a screenshot of this screen, as you'll need it later to dial that gate. Or 
 
 ## Operating the gate
 Currently, there is only one viable option, The DHD.
-> [[images/dhd.png]]
+> [[images/dhd2.jpg]]
 
 So now, go craft it. Then, place it within 10 block horizontal and 2 block vertical radius around the formed gate's base block(Configurable).
 
@@ -52,7 +51,7 @@ More info on [DHD](Dial-Home-Device-(DHD)) page.
 > My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
 
 ## Power draw
-> [[images/stargate_capacity.png]]
+> [[images/stargate_capacity.jpg]]
 > Giant capacitor, eh?<br>
 > Indeed.
 
@@ -74,5 +73,5 @@ Buffers are selected based of which buffer can handle required amount of energy,
 If you want to be able to make cross-dimensional dials, you'll need some half-ascended O'Neill's magic. Jk you just need **Stargate Glyph Upgrade**. Insert it from the top of the base block on merged gate. Then right-click with the [Ancient Analyzer](Ancient-Analyzer) as usuall.<br><br>
 
 Should look like this:
-> [[images/stargate_gui_7.png]]
+> [[images/stargate_gui_7.jpg]]
 > *Chevron seven is... engaged?*

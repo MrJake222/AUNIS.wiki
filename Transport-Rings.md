@@ -1,5 +1,5 @@
 # Transport Rings
-> [[images/transportrings_action.png]]
+> [[images/transportrings_action.jpg]]
 > Transport rings in action
 
 **Transport rings** are the way of travelling to much shorter distances than through Stargates. Useful mainly for vertical transport. 
@@ -8,12 +8,12 @@
 Rings have (relatively) small horizontal range. Default one is radius of 25 blocks each way(configurable) and unlimited(255 blocks) vertical range.
 
 ## Operation
-> [[images/transportrings_platform.png]]
+> [[images/transportrings_platform.jpg]]
 > Nice looking platfrom made from Marble(Project Red) and Skystone(Applied Energistics 2)
 
 You'll need to make a platform for the rings. Technically you don't need. But it looks nice and it's very practical. 
 
-> [[images/transportrings_invisibleblocks.png]]
+> [[images/transportrings_invisibleblocks.jpg]]
 > Invisible blocks placement
 
 The rings place invisible light-emmiting blocks at positions showed above. 3 blocks tall, 1 blocks above ground columns. They are blocking entities from leaving the rings while present. **Rings need 7x4x7 clear area around rings block.**
@@ -23,7 +23,7 @@ The rings place invisible light-emmiting blocks at positions showed above. 3 blo
 Matter now is swapped between the two platforms(Items, mobs and blocks). 
 
 ## Transport Rings Controller
-> [[images/transportrings_controller.png]]
+> [[images/transportrings_controller.jpg]]
 > Goa'uld variant - the only one available now
 When the controller is placed in the world it links itself to the *Transport Rings Block* in 10 block radius(configurable)
 
@@ -31,13 +31,13 @@ When the controller is placed in the world it links itself to the *Transport Rin
 You can operate up to 6 rings on one grid. This limit is enforced by number buttons available on the controller. The address can be set by clicking with [Ancient Analyzer](Ancient-Analyzer) either on linked controller or the block itself.
 
 ## GUI
-> [[images/transportrings_gui.png]]
+> [[images/transportrings_gui.jpg]]
 > Colorful!
 
 The GUI is used to set address and name for current ring platform. It checks for duplicates and registers itself within found platforms. If you put the platform in the grid(by settings it's address), other platforms should appear below. Now, go ahead and dial it!
 
 ## Dialing
-> [[images/transportrings_controller_addresses.png]]
+> [[images/transportrings_controller_addresses.jpg]]
 > The order of addressing
 
 You just need to right-click the controller pointing the crosshair at the right address.

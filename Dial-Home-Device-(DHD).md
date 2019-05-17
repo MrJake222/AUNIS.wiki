@@ -1,5 +1,5 @@
 # Dial Home Device (DHD)
-> [[dhd.png]]
+> [[dhd.jpg]]
 > DHD in-game
 
 **Dial Home Device** is used to dial the gate, the Ancient way.
