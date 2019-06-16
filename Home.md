@@ -19,6 +19,7 @@ And I advise you to include **JEI** also. I won't be documenting craftings here.
 ## Mods and shaders used in the screenshots
 * Optifine + SEUS Renewed shaders
 * Project Red (Marble) & Applied Energistics (Sky Stone)
+* Thermal series mods by TeamCOFH
 
 
 
