@@ -8,9 +8,10 @@ So, It consists of two main parts:
 * Crystal Infuser (charger)
 * DHD Control Crystal (storage)
 
-Of course you can also plug in directly to the base block.
+You can place *DHD Control Crystal* by right-clicking the rear-side of the DHD.<br>
+Of course you can also plug conduits in directly to the base block.
 
-# Crystal Infuser
+## Crystal Infuser
 > [[images/crystalinfuser.jpg]]<br>
 > Crystal Infuser in game
 
