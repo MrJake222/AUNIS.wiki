@@ -1,6 +1,6 @@
 # Notebook Page
 > [[images/page_notebook.jpg]]<br>
-> Notebook Page in-game
+> *Dual wielding!*
 
 **Notebook Page** is a convenient way of keeping track of your gates. They hold 6 or 7 glyphs and they display a *Point of Origin* not to confuse newcomers.
 
