@@ -37,9 +37,10 @@ The GUI consists of two main parts:
 In the first part, the address is shown(duh). Without a **Stargate Glyph Upgrade** you're going to see 6 symbols. If the upgrade was installed it'll show 7 symbols. ***This is required for cross-dimensional travel.*** See [DHD](Dial-Home-Device-(DHD)) page.<br><br>
 
 Make a screenshot of this screen, as you'll need it later to dial that gate. Or sketch it, if you're brave enough.
+> Or use a brand-new(1.4-beta) feature called **[The Notebook Page](Notebook-Page)**
 
+<br><br>
 *Names are here only for reference. They serve no real purpose when dialing.*
-> I'm thinking about making an Address Book item where you can store all your addresses. I'm not sure if this kind of rendering is possible with current forge. If it's possible, it will probably be the first feature I'm going to implement in the near-future.
 
 ## Operating the gate
 Currently, there is only one viable option, The DHD.
