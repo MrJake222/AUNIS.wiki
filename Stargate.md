@@ -39,7 +39,6 @@ In the first part, the address is shown(duh). Without a **Stargate Glyph Upgrade
 Make a screenshot of this screen, as you'll need it later to dial that gate. Or sketch it, if you're brave enough.
 > Or use a brand-new(1.4-beta) feature called **[The Notebook Page](Notebook-Page)**
 
-<br><br>
 *Names are here only for reference. They serve no real purpose when dialing.*
 
 ## Operating the gate
@@ -56,6 +55,12 @@ When you finally hit this Bright Red Button and the horizon stabilizes itself, y
 > Kawoosh!
 
 > My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
+
+## Camo blocks
+> [[images/stargate_camo.jpg]]<br>
+> *Camouflage!*
+
+All blocks except Stargate Base can be buried in another block(i.e. they display the other block's model). To do this, you need to right-click with the block held on the block you want to bury. Slabs and double slabs now working! (1.4-beta)
 
 ## Power draw
 > [[images/stargate_capacity.jpg]]
