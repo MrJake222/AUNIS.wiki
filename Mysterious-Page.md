@@ -22,6 +22,9 @@ When you right-click it, it **generates** new Stargate at random coords(adjustab
 Then, It gives you the address of the gate as a [Notebook Page](Notebook-Page). You only need to assemble your SG·1...
 
 ## Preparation for the journey
+> [[images/page_mysterious_fucked.jpg]]<br>
+> *See? You're fucked.*
+
 **Be warned. The gate can spawn without the control crystal or the DHD.** Or the gate can be malformed by Minecraft terrain generation.<br>
 
 It's advised to take a full set with you.
