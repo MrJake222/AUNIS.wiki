@@ -1,0 +1,52 @@
+> Work in progress feature. <br>
+> This hasn't been released yet.
+
+# OpenComputers
+> [[images/oc_banner.jpg]]<br>
+> *Inception*
+
+**[OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers)** is a mod about computers(duh). It adds fancy-style, modular screens, PCs, servers and much more.<br><br>
+AUNIS is compatible with these computers(as of version 1.5) and provides SGC-style dialing by them.
+
+## Methods
+List of methods some tileentites support
+
+### Stargate Base
+* `engageSymbol(symbolName:string): table`
+<br>Spins the ring to the given symbol and engages/locks it.
+<br>`symbolName` is the name of the symbol to be engaged.
+<br>**Returns** in order:
+<br>`status` if null, failure. Otherwise "stargate_spin".
+<br>`stargate_failure_*` name of the failure.
+<br>`description` description of the failure.
+
+* `engageGate()` <br>Tries to open the gate.
+<br>**Returns** in order:
+<br>`gateState` can be one of: [OK, NOT_ENOUGH_POWER, ADDRESS_MALFORMED]
+
+## Signals
+Some of AUNIS blocks generate signals. Most of methods are aimed to be non-blocking, so you'll need callbacks to be able to properly drive a Stargate for example. Here is the list of blocks and signals they emit.
+
+### Stargate Base
+* `stargate_added(address: string, caller: boolean, 7*symbolName: string)`
+<br>Emmited when Stargate started to spin after succesful `engageSymbol` call.
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` always false in this case.
+<br>`7*symbolName` 7 symbols representing the Gate address in the Stargate network<br>
+
+* `stargate_spin_start(address: string, caller: boolean, symbolCount: number, lock: boolean, symbolName: string)`
+<br>Emmited when Stargate started to spin after succesful `engageSymbol` call.
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` true if the event was triggered by the action originated from this computer.
+<br>`symbolCount` is the index of chevron to be locked/engaged.
+<br>`lock` true if the 7th/8th chevron is locking.
+<br>`symbolName` name of the symbol to lock<br>
+
+* `stargate_spin_chevron_engaged(caller: boolean, address: string, symbolCount: number, lock: boolean, symbolName: string)`
+<br>Emmited when Stargate finished engaging/locking the symbol after succesful `engageSymbol` call.
+<br>`caller` true if the event was triggered by the action originated from this computer.
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`symbolCount` is the index of chevron to be locked/engaged.
+<br>`lock` true if the 7th/8th chevron is locking.
+<br>`symbolName` name of the symbol to lock
+ 
