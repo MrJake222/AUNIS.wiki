@@ -42,11 +42,29 @@ Some of AUNIS blocks generate signals. Most of methods are aimed to be non-block
 <br>`lock` true if the 7th/8th chevron is locking.
 <br>`symbolName` name of the symbol to lock<br>
 
-* `stargate_spin_chevron_engaged(caller: boolean, address: string, symbolCount: number, lock: boolean, symbolName: string)`
+* `stargate_spin_chevron_engaged(address: string, caller: boolean, symbolCount: number, lock: boolean, symbolName: string)`
 <br>Emmited when Stargate finished engaging/locking the symbol after succesful `engageSymbol` call.
-<br>`caller` true if the event was triggered by the action originated from this computer.
 <br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` true if the event was triggered by the action originated from this computer.
 <br>`symbolCount` is the index of chevron to be locked/engaged.
 <br>`lock` true if the 7th/8th chevron is locking.
 <br>`symbolName` name of the symbol to lock
+
+* `stargate_incoming_wormhole(address: string, caller: boolean, dialedAddressSize: number)`
+<br>Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` always false in this case.
+<br>`dialedAddressSize` how many symbols dialing site pressed on the DHD(or computer).
+
+* `stargate_open(address: string, caller: boolean, isInitiating: boolean)`
+<br>Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` always false in this case.
+<br>`isInitiating` if the gate is being opened from this end.
+
+* `stargate_close(address: string, caller: boolean)`
+<br>Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` always false in this case.
+
  
