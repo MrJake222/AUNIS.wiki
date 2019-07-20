@@ -1,6 +1,3 @@
-> Work in progress feature. <br>
-> This hasn't been released yet.
-
 # OpenComputers
 > [[images/oc_banner.jpg]]<br>
 > *Inception*
