@@ -40,7 +40,7 @@ Some of AUNIS blocks generate signals. Most of methods are aimed to be non-block
 <br>`caller` true if the event was triggered by the action originated from this computer.
 <br>`symbolCount` is the index of chevron to be locked/engaged.
 <br>`lock` true if the 7th/8th chevron is locking.
-<br>`symbolName` name of the symbol to lock<br>
+<br>`symbolName` name of the symbol to lock.<br>
 
 * `stargate_spin_chevron_engaged(address: string, caller: boolean, symbolCount: number, lock: boolean, symbolName: string)`
 <br>Emmited when Stargate finished engaging/locking the symbol after succesful `engageSymbol` call.
@@ -48,7 +48,15 @@ Some of AUNIS blocks generate signals. Most of methods are aimed to be non-block
 <br>`caller` true if the event was triggered by the action originated from this computer.
 <br>`symbolCount` is the index of chevron to be locked/engaged.
 <br>`lock` true if the 7th/8th chevron is locking.
-<br>`symbolName` name of the symbol to lock
+<br>`symbolName` name of the symbol to lock.<br>
+
+* `stargate_dhd_chevron_engaged(address: string, caller: boolean, symbolCount: number, lock: boolean, symbolName: string)`
+<br>Emmited when a glyph is pressed on a DHD while the computer is attached to the Gate.
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` true if the event was triggered by the action originated from this computer.
+<br>`symbolCount` is the index of chevron to be locked/engaged.
+<br>`lock` true if the 7th/8th chevron is locking.
+<br>`symbolName` name of the symbol to lock.
 
 * `stargate_incoming_wormhole(address: string, caller: boolean, dialedAddressSize: number)`
 <br>Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
@@ -67,4 +75,15 @@ Some of AUNIS blocks generate signals. Most of methods are aimed to be non-block
 <br>`address` is the OpenComputers network address of the Stargate component.
 <br>`caller` always false in this case.
 
+* `stargate_failed(address: string, caller: boolean)`
+<br>Emmited when Stargate fails to open, either on `engageGate` or BRB press.
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` always false in this case.
+
+* `stargate_traveler(address: string, caller: boolean, inbound: boolean, player: boolean)`
+<br>Emmited when Stargate receives on transmits matter.
+<br>`address` is the OpenComputers network address of the Stargate component.
+<br>`caller` always false in this case.
+<br>`inbound` the entity is travelling from the other end.
+<br>`player` the entity is a player(could be item, animal, minecart, arrow...).
  
