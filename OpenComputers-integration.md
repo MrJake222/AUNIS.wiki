@@ -88,4 +88,6 @@ Some of AUNIS blocks generate signals. Most of methods are aimed to be non-block
 <br>`caller` always false in this case.
 <br>`inbound` the entity is travelling from the other end.
 <br>`player` the entity is a player(could be item, animal, minecart, arrow...).
- 
+
+## Simple dialing program
+Chech out this [gist](https://gist.github.com/MrJake222/c4f8eab50dd91e8b133a8d51616d7eb7).
