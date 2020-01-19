@@ -25,6 +25,7 @@ List of methods some tileentites support
 <br>**Returns** nothing(success) or in order:
 <br>`stargate_failure_*` can be one of: [stargate_failure_wrong_end, stargate_failure_not_open].
 <br>`description` description of the failure.
+<br>`stargateState` current Stargate state.
 
 ## Signals
 Some of AUNIS blocks generate signals. Most of methods are aimed to be non-blocking, so you'll need callbacks to be able to properly drive a Stargate for example. Here is the list of blocks and signals they emit.
