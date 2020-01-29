@@ -9,7 +9,7 @@ AUNIS is compatible with these computers(as of version 1.5) and provides SGC-sty
 List of methods some tileentites support
 
 ### Stargate Base
-* `engageSymbol(symbolName:string): table`
+* `engageSymbol(symbolName:string or symbolIndex:number): table`
 <br>Spins the ring to the given symbol and engages/locks it.
 <br>`symbolName` is the name of the symbol to be engaged.
 <br>**Returns** in order:
