@@ -19,7 +19,7 @@ List of methods some tileentites support
 
 * `engageGate()` <br>Tries to open the gate.
 <br>**Returns** in order:
-<br>`gateState` can be one of: [OK, NOT_ENOUGH_POWER, ADDRESS_MALFORMED]
+<br>`gateState` can be one of: [OK, NOT_ENOUGH_POWER, ADDRESS_MALFORMED(could mean that the target gate is busy)]
 
 * `disengageGate()` <br>Tries to close the gate.
 <br>**Returns** nothing(success) or in order:
