@@ -41,8 +41,16 @@ Make a screenshot of this screen, as you'll need it later to dial that gate. Or 
 
 *Names are here only for reference. They serve no real purpose when dialing.*
 
+## Safety precautions
+Keep in mind that the *event horizon* and the *unstable vortex* a.k.a *Kawoosh* from 1.6 **kills entities** and **vaporizes blocks**. You can see the range of it by enabling one of the config options in the *Debug* section:<br>
+* **Render bounding boxes** - You can see the effect live.
+  > [[images/stargate_horizon_killing_live.gif]]
+* **Render whole kawoosh bounding box** - Forces the whole Kawoosh killing box to diplay.
+  >  [[images/stargate_horizon_killing_whole.jpg]]
+> This options are client-side
+
 ## Operating the gate
-Currently, there is only one viable option, The DHD.
+Currently, there are two viable options, The DHD and the [OpenComputers](OpenComputers-integration) way. Here, we'll discuss the first one.
 > [[images/dhd2.jpg]]
 
 So now, go craft it. Then, place it within 10 block horizontal and 2 block vertical radius around the formed gate's base block(Configurable).
