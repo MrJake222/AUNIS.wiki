@@ -2,6 +2,7 @@
 
 **Stargates** are main structure added by this mod.
 They can teleport you, your items and items thrown at it.
+> This page is mainly for Milky Way style gates but some of the information apply globally. This is a subject to change. From 1.6 Orlin gates are available, see [here](Stargate-Orlin).
 
 ## Building
 **Stargates** are big multiblock structures that consists of:
@@ -45,7 +46,7 @@ Make a screenshot of this screen, as you'll need it later to dial that gate. Or 
 Keep in mind that the *event horizon* and the *unstable vortex* a.k.a *Kawoosh* from 1.6 **kills entities** and **vaporizes blocks**. You can see the range of it by enabling one of the config options in the *Debug* section:<br>
 * **Render bounding boxes** - You can see the effect live.
   > [[images/stargate_horizon_killing_live.gif]]
-* **Render whole kawoosh bounding box** - Forces the whole Kawoosh killing box to diplay.
+* **Render whole kawoosh bounding box** - Forces the whole Kawoosh killing box to diplay. Also, displays which blocks will be vaporized within the gate.
   >  [[images/stargate_horizon_killing_whole.jpg]]
 > This options are client-side
 
