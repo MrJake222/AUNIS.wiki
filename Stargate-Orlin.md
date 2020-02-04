@@ -10,7 +10,8 @@
 > Insert the base block inside.
 
 ## Means of operation
-You need to obtain a [Notebook Page](Notebook-Page), right-click it onto the base block and power it up with redstone.
+You need to obtain a [Notebook Page](Notebook-Page), right-click it onto the base block and power it up with redstone.<br><br>
+For now, power draw is the same as the Milky Way now, but it's all temporary.
 
 > [[images/stargate_orlin_active.jpg]]<br>
 > And jump...
