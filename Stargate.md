@@ -45,6 +45,10 @@ Make a screenshot of this screen, as you'll need it later to dial that gate. Or 
 Keep in mind that the *event horizon* and the *unstable vortex* a.k.a *Kawoosh* from 1.6 **kills entities** and **vaporizes blocks**. You can see the range of it by enabling one of the config options in the *Debug* section:<br>
 * **Render bounding boxes** - You can see the effect live.
   > [[images/stargate_horizon_killing_live.gif]]
+
+  > <video autoplay loop><source src="images/stargate_horizon_killing_live.mp4" type="video/mp4"></video>
+
+  > [[images/stargate_horizon_killing_live.mp4]]
 * **Render whole kawoosh bounding box** - Forces the whole Kawoosh killing box to diplay.
   >  [[images/stargate_horizon_killing_whole.jpg]]
 > This options are client-side
