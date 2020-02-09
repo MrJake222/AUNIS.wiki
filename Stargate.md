@@ -6,13 +6,13 @@ They can teleport you, your items and items thrown at it.
 
 ## Building
 **Stargates** are big multiblock structures that consists of:
-* 16 *Stargate Ring Blocks*
+* 8 *Stargate Ring Blocks*
 * 9 *Stargate Chevron Blocks*
 * 1 *Stargate Base Block*
 
 They must be built as shown:
-> [[images/stargate_pattern.jpg]]
-> Replace grass block with *Stargate Base Block*
+> [[images/stargate_pattern_new.jpg]]<br>
+> This is the new pattern *(1.7)*. For old one, see [here](images/stargate_pattern.jpg).
 
 ## Merging
 When the Stargate is built properly, proper model is being rendered instead of plain blocks. 
