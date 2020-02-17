@@ -35,7 +35,7 @@ Tries to open the gate.
 Tries to close the gate.
 <br>**Returns**:
 <br>`status` If **null**, command failed, otherwise *"stargate_disengage"*.
-<br>`stargate_failure_*` can be one of: (**wrong_end**, **not_open**).
+<br>`stargate_failure_*` can be one of: (**wrong_end**, **not_open**, **not_merged**).
 <br>`description` **description** of the failure.
 
 ## Signals
