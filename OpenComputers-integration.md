@@ -1,5 +1,5 @@
 # OpenComputers
-> [[images/oc_banner.jpg]]<br>
+> [[images/oc_banner_new.jpg]]<br>
 > *Inception*
 
 **[OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers)** is a mod about computers(duh). It adds fancy-style, modular screens, PCs, servers and much more.<br><br>
