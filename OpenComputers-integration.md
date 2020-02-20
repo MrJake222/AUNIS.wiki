@@ -23,6 +23,8 @@ Spins the ring to the given symbol and engages/locks it.
 <br>`stargate_failure_*` Name of the failure (**busy**, **full**, **contains**, **not_merged**).
 <br>`description` **description** of the failure.
 
+> From *1.8* **don't use** `engageGate` as the gate engages automatically.
+
 * `engageGate()`
 Tries to open the gate.
 <br>**Returns**:
