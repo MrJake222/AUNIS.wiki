@@ -1,6 +1,6 @@
 # Console commands
 
-* _/sgquery_<br>
+* _/sgquery_ [dimID]<br>
 Querying all Stargates in the world.
 
 * /sgcloseall [world or "force"] ["force"]<br>
