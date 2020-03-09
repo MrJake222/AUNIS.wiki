@@ -2,6 +2,19 @@
 
 > Here you can keep track of what has changed and seek for new releases.
 
+### Beta 1.7 - Size update
+* Added Stargates' size options
+
+### Beta 1.7 - Size update
+* Added Stargates' size options
+
+### Beta 1.6 - Orlin's gate update
+* Added Orlin's gate and abstracted a lot of logic
+
+### Beta 1.5 - OpenComputers update
+* Added OpenComputers support(For docs see wiki)
+* Fixed many many bugs related to rendering and sounds(See this issue)
+
 ### Beta 1.4 - Mysterious Page Update
 * Added Mysterious Page
   * Spawns random Stargate in Overworld and gives you a Notebook Page with It's address
