@@ -2,8 +2,12 @@
 
 > Here you can keep track of what has changed and seek for new releases.
 
-### Beta 1.7 - Size update
-* Added Stargates' size options
+### Beta 1.8 - Nether update
+* Rewrote rendering, servers should no longer crash.
+* Ring is now spinning only when dialing from OC. Accurately ;)
+* Ghosts blocks being shown when not merged base block is placed down.
+* Orlin gates now generate Nether structure which the player can visit without the use of the Nether portal. Also they break after second use.
+* Added Orlin's gate crafting
 
 ### Beta 1.7 - Size update
 * Added Stargates' size options
