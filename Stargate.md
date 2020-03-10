@@ -87,7 +87,7 @@ The other method involves DHD and charged control crystal, see [DHD](Dial-Home-D
 Buffers are selected based of which buffer can handle required amount of energy, but the gate's buffer comes first.
 
 ### Maths behind energy draw
-> To be reworked<br>
+See [here](Power-system).
 
 ## Upgrades
 ### Stargate Glyph Upgrade
