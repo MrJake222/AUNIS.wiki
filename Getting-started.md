@@ -1,8 +1,18 @@
-# Getting started with AUNIS
+> Before you go for the Stargate, you should have reliable power generation ready at your base.
+
+# Getting started with AUNIS (1.8 and above)
+
+So for Survival worlds I really recommend you getting some Nether portal blocking mod ([this](https://www.curseforge.com/minecraft/mc-mods/pams-portal-poof) for example) for a better experience.
+
+* Build Orlin's gate.
+* Go to the Nether with it.
+* Gather enough Quartz and Naquadah.
+
+**BEWARE**: Orlin's gate is only working for you to travel in and out. Two times. No more.
+
+# Getting started with AUNIS (pre-1.8)
 
 First, You'll need to get those diamonds. And go to **Nether**. And grab a shit-ton of **Naquadah** and **Quartz**.
-
-> Before you go for the Stargate, you should have reliable power network at your base. Stargate consumes around ***15 milion RF*** per 30 average openings(Average means dialing across 1500m and keeping the gate open for 10s)
 
 ## Naquadah Ore
 > [[images/naquadah_ore.png]]<br>
