@@ -32,7 +32,7 @@ The outcome is this adjusted distance:
 
 The profitability of the Stargate rises with distances above 5,000 blocks. Here is a quick summary:
 > [[images/power_summary.jpg]]<br>
-> Power consumption summary.
+> Power consumption summary. Keep alive cost is calculated for the open time of 20 seconds. Open cost per block and keep alive cost per block per tick can be changed in config.
 
 This does not, however, take into account the dimension power offset. This is read from **config/aunis_dimensions.json** on world's load. The power is calculated relatively to the Overworld and can be changed in the config file anytime(World should be reloaded). Default offset is 0, but there are some defaults set. Here are the offsets in milions of RF(open cost only):
 > [[images/power_dimensions.jpg]]<br>
