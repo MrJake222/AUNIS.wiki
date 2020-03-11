@@ -10,11 +10,11 @@ Closing all gates in world/dimension.<br>
 World can be "world" to limit closing to the current player's dimension, a dimension id or can be skipped for no dimension limit. You can force close the not initiating gates from *1.8*.
 
 * _/sggivepage_ (glyph)x6 [7th or biome] [biome]<br>
-Gives the player a Notebook Page with given address and biome color. Glyphs should be space-separated and given in english. The "biome" argument determines the color of the *paths* on the item. Possible values:<br>
+Gives the player a Notebook Page with given address and biome color. Glyphs should be space-separated and given in english. **If glyph name contains space it should be written with a "-".** The "biome" argument determines the color of the *paths* on the item. Possible values:<br>
 [[images/page_biome_values.jpg]]<br>
 
 * _/sgsetaddress (glyph)x7<br>
-Sets the gate's address to given value. The player should be pointing at the Stargate Base to be able to perform the command. Glyphs should be space-separated and given in english.
+Sets the gate's address to given value. The player should be pointing at the Stargate Base to be able to perform the command. Glyphs should be space-separated and given in english. **If glyph name contains space it should be written with a "-".**
 
 * _/sgprepare_<br>
 **PLEASE DON'T USE IT ON YOUR VALUABLE WORLDS IT'LL BRICK THEMB**<br>
