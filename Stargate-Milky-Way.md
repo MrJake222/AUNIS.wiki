@@ -24,6 +24,7 @@ Now, You'll need to read It's address.
 Stargate address consists of:
 * 6 main symbols
 * 1 cross-dimension symbol
+* 1 Code override symbol (for switching to and from the universe gate system)
 * Point of origin(dialed on the **DHD**)
 
 To open Stargate's GUI just right-click the base block.
