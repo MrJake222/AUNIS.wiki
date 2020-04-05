@@ -15,7 +15,7 @@ They must be built as shown:
 > As of *1.7*, this is the new default pattern(**Small** and **Medium**). For old one(aka **Large**), see [here](images/stargate_pattern.jpg).
 
 ## Merging
-When the Stargate is built properly, proper model is being rendered instead of plain blocks. 
+When the Stargate is built properly, the proper model is being rendered instead of plain blocks. 
 > [[images/stargate_merged.jpg]]
 <br>
 Now, You'll need to read It's address.
@@ -26,7 +26,7 @@ Stargate address consists of:
 * 1 cross-dimension symbol
 * Point of origin(dialed on the **DHD**)
 
-To open Stargate's GUI just right-click the base block with [Ancient Analyzer](Ancient-Analyzer).
+To open Stargate's GUI just right-click the base block.
 
 ## GUI
 image outdated
