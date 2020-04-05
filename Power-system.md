@@ -35,9 +35,3 @@ The profitability of the Stargate rises with distances above 5,000 blocks. Here 
 This does not, however, take into account the dimension power offset. This is read from **config/aunis_dimensions.json** on world's load. The power is calculated relatively to the Overworld and can be changed in the config file anytime(World should be reloaded). Default offset is 0, but there are some defaults set. Here are the offsets in milions of RF(open cost only):
 > [[images/power_dimensions.jpg]]<br>
 > Dimensions power offsets summary.
-
-## Crystal Infuser
-> [[images/crystalinfuser.jpg]]<br>
-> Crystal Infuser in game
-
-Charges the crystal. Has small internal buffer. You place/take the crystal from it by right-clicking.
