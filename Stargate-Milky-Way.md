@@ -32,16 +32,19 @@ To open Stargate's GUI just right-click the base block.
 ## GUI
 image outdated
 > [[images/stargate_gui.jpg]]
-![Updated image](https://drive.google.com/open?id=1rEMNr-XwbXdGqGJLzwhN47xW2cQgMRJK)
+> [Updated image](https://drive.google.com/open?id=1rEMNr-XwbXdGqGJLzwhN47xW2cQgMRJK)
 
-The GUI consists of two main parts:
+The GUI consists of three main parts:
+* The upgrade part
 * The address part
 * The power part
 
-In the first part, the address is shown(duh). Without a **Stargate Glyph Upgrade** you're going to see 6 symbols. If the upgrade was installed it'll show 7 symbols. ***This is required for cross-dimensional travel.*** See [DHD](Dial-Home-Device-(DHD)) page.<br><br>
+In the first part. You will see 4 item slots the first item you will need to place in any of these slots is the Milky way Glyphs crystal (you will need this to view and save the address to a notebook page) once you have inserted said crystal into any of the 4 slots you will notice a tab appear on the right-hand side of the GUI when you click on this tab you will be faced with the [Milky way address tab](https://drive.google.com/open?id=1KGZLHPcHH8ufwL3zV_uC72RELFlJAsPt) in this tab there will be an item slot where you can put a notebook page to record the address of this gate. two of the other slots will be used for the other two address types (universe and pegasus) and the last of the 4 slots will, of course, be used for the stargate glyph upgrade.
+
+In the tab or tabs Without a **Stargate Glyph Upgrade** you're going to see 6 symbols. If the upgrade was installed it'll show 8 symbols. ***The first 7 are required for cross-dimensional travel.*** See [DHD](Dial-Home-Device-(DHD)) page.<br><br>
 
 Make a screenshot of this screen, as you'll need it later to dial that gate. Or sketch it, if you're brave enough.
-> Or use a brand-new(1.4-beta) feature called **[The Notebook Page](Notebook-Page)**
+> Or use a **[Notebook Page](Notebook-Page)**
 
 *Names are here only for reference. They serve no real purpose when dialing.*
 
