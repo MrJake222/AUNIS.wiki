@@ -44,7 +44,7 @@ Some of AUNIS blocks generate signals. Most of methods are aimed to be **non-blo
 ### Universal parameters
 All signals received by your computer will have *at least* **2 parameters**:
 <br>`address` is the OpenComputers network address of the Stargate component.
-<br>`caller` true if the event was triggered by the action originated from this computer.
+<br>`caller` true if the event was triggered by the action originated from this computer. If action don't originate from the user, `caller` is always false.
 
 ### Stargate Base
 * `stargate_spin_start(address: string, caller: boolean, symbolCount: number, lock: boolean, symbolName: string)`
@@ -64,7 +64,6 @@ Emmited when Stargate finished engaging/locking the symbol after succesful `enga
 * `stargate_dhd_chevron_engaged(address: string, caller: boolean, symbolCount: number, lock: boolean, symbolName: string)`
 Emmited when a glyph is pressed on a DHD while the computer is attached to the Gate.
 <br>**Parameters**:
-<br>`caller` always `false` in this case.
 <br>`symbolCount` is the **index** of **chevron** to be locked/engaged.
 <br>`lock` `true` if the 7th/8th chevron is **locking**.
 <br>`symbolName` **name** of the **symbol** to lock.
@@ -72,28 +71,23 @@ Emmited when a glyph is pressed on a DHD while the computer is attached to the G
 * `stargate_incoming_wormhole(address: string, caller: boolean, dialedAddressSize: number)`
 Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
 <br>**Parameters**:
-<br>`caller` always `false` in this case.
 <br>`dialedAddressSize` how many symbols dialing site pressed on the **DHD** (or computer).
 
 * `stargate_open(address: string, caller: boolean, isInitiating: boolean)`
 Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
 <br>**Parameters**:
-<br>`caller` always `false` in this case.
 <br>`isInitiating` if the gate is being opened from this end.
 
 * `stargate_close(address: string, caller: boolean)`
 Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
 <br>**Parameters**:
-<br>`caller` always `false` in this case.
+<br>`reason` the reason why the gate closed. Can be one of [`requested`, `connection_lost`, `out_of_power`, `command`].
 
 * `stargate_failed(address: string, caller: boolean)`
-<br>**Parameters**:
 <br>Emmited when Stargate fails to open, either on `engageGate` or BRB press.
-<br>`caller` always `false` in this case.
 
 * `stargate_traveler(address: string, caller: boolean, inbound: boolean, player: boolean)`
 <br>**Parameters**:
 <br>Emmited when Stargate receives on transmits matter.
-<br>`caller` always `false` in this case.
 <br>`inbound` the **Entity** is travelling from the other end.
 <br>`player` the **Entity** is a **EntityPlayerMP**(could be item, animal, minecart, arrow...).
