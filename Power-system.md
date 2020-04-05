@@ -5,7 +5,7 @@ Currently power system of AUNIS ***is not standalone***. It lacks power generati
 > Naquadah Generator is planned. Don't worry. And also DHD is going to get it's [Cold fusion reactor](https://stargate.fandom.com/wiki/Cold_fusion_reactor_core), someday.
 
 So, It consists of two main parts:
-* DHD cold fusion (charger)
+* DHD [cold fusion] (https://stargate.fandom.com/wiki/Cold_fusion_reactor_core) (charger)
 * Capacitor bank (storage)
 
 You can place *DHD Control Crystal* by right-clicking the rear-side of the DHD.<br>
