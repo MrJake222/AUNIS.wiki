@@ -32,6 +32,7 @@ To open Stargate's GUI just right-click the base block.
 ## GUI
 image outdated
 > [[images/stargate_gui.jpg]]
+![Updated image](https://drive.google.com/open?id=1rEMNr-XwbXdGqGJLzwhN47xW2cQgMRJK)
 
 The GUI consists of two main parts:
 * The address part
