@@ -1,5 +1,7 @@
 # Ancient Analyzer
 
+As of Aunis version 1.9 the Ancient analyzer has been removed.
+
 > ![Ancient analyzer item](images/analyzer_ancient64.png)<br>
 > Ancient analyzer in-game
 
