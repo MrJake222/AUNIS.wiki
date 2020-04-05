@@ -29,6 +29,7 @@ Stargate address consists of:
 To open Stargate's GUI just right-click the base block with [Ancient Analyzer](Ancient-Analyzer).
 
 ## GUI
+image outdated
 > [[images/stargate_gui.jpg]]
 
 The GUI consists of two main parts:
