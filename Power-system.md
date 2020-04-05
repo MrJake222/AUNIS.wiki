@@ -1,8 +1,6 @@
 # Power system of AUNIS
 
-Currently power system of AUNIS ***is not standalone***. It lacks power generation. It depends on Thermal Expansion machines, so I focused on finishing the mod, not adding another cable system.
-
-> Naquadah Generator is planned. Don't worry.
+> [Naquadah Generator](https://stargate.fandom.com/wiki/Naquadah_generator) is planned. Don't worry.
 
 So, It consists of two main parts:
 * DHD [cold fusion](https://stargate.fandom.com/wiki/Cold_fusion_reactor_core) (charger)
