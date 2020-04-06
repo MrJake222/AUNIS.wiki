@@ -69,7 +69,7 @@ When you finally hit this Bright Red Button and the horizon stabilizes itself, y
 > [[images/stargate_open.jpg]]<br>
 > Kawoosh!
 
-> My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.
+~~~> My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.~~~
 
 ## Camo blocks
 > [[images/stargate_camo.jpg]]<br>
@@ -78,26 +78,28 @@ When you finally hit this Bright Red Button and the horizon stabilizes itself, y
 All blocks except Stargate Base can be buried in another block(i.e. they display the other block's model). To do this, you need to right-click with the block held on the block you want to bury. Slabs and double slabs now working! (1.4-beta)
 
 ## Power draw
+Image outdated
 > [[images/stargate_capacity.jpg]]
 > Giant capacitor, eh?<br>
 > Indeed.
+[New energy buffer](https://drive.google.com/open?id=15jpmQFqYQDwrs0JJ_HUh3bVeB3CBmDyJ)
 
 There are two ways of powering the Stargate:
 * Internal gate buffer
-* DHD Control Crystal
+* DHD control crystal (as of aunis 1.9 the control crystal no longer stores energy)
 
-The gate itself can hold as much as 15 milion RF. This buffer can be charged by pluging ForgeEnergy-compatible cable at the base block of the Stargate. 
+The gate itself can hold as much as 71.28 million RF when full upgraded with capacitor banks without upgrades it can only 25% of the max each upgrade adds 25% more storage maxed at 100%. This buffer can be charged by plugging ForgeEnergy-compatible cable at the base block of the Stargate or by the DHD [cold fusion reactor](https://stargate.fandom.com/wiki/Cold_fusion_reactor_core). 
 
-The other method involves DHD and charged control crystal, see [DHD](Dial-Home-Device-(DHD)). The gate will draw power from crystal's buffer. Convenient for off-world gates.
+The other method involves DHD and charged control crystal, see [DHD](Dial-Home-Device-(DHD)). The gate will draw power from crystal's buffer. Convenient for off-world gates. (as of aunis 1.9 this method can no longer be used)
 
-Buffers are selected based of which buffer can handle required amount of energy, but the gate's buffer comes first.
+Buffers are selected based of which buffer can handle required amount of energy, but the gate's buffer comes first. (as of aunis 1.9 only the gate has a buffer)
 
 ### Maths behind energy draw
 See [here](Power-system).
 
 ## Upgrades
 ### Stargate Glyph Upgrade
-If you want to be able to make cross-dimensional dials, you'll need some half-ascended O'Neill's magic. Jk you just need **Stargate Glyph Upgrade**. Insert it from the top of the base block on merged gate. Then right-click with the [Ancient Analyzer](Ancient-Analyzer) as usuall.<br><br>
+If you want to be able to make cross-dimensional dials, you'll need some half-ascended O'Neill's magic. Jk you just need **Stargate Glyph Upgrade**. Insert it into one of the four upgrade slots in the stargte GUI.
 
 Should look like this:
 > [[images/stargate_gui_7.jpg]]
