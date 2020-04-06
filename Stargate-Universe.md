@@ -57,14 +57,14 @@ Keep in mind that the *event horizon* and the *unstable vortex* a.k.a *Kawoosh* 
 > This options are client-side
 
 ## Operating the gate
-Currently, there are two viable options, The DHD and the [OpenComputers](OpenComputers-integration) way. Here, we'll discuss the first one.
-> [[images/dhd2.jpg]]
+Currently, there are two viable options, The [Universe remote](Universe-remote) and the [OpenComputers](OpenComputers-integration) way. Here, we'll discuss the first one.
+> 
 
-So now, go craft it. Then, place it within 10 block horizontal and 2 block vertical radius around the formed gate's base block(Configurable).
+So now, go find the remote in a ~~[REDACTED]~~.
 
-Dialing procedure is described on the [DHD](Dial-Home-Device-(DHD)) page.
+Universe remote dialing procedure is described on the [Universe remote](Universe-remote) page.
 
-When you finally hit this Bright Red Button and the horizon stabilizes itself, you will be ready to explore the unknown.
+When you finally finish dialing and the horizon stabilizes itself, you will be ready to explore the unknown.
 
 > ![Universe](https://drive.google.com/open?id=1ekQ7xetEzv26YnY2oEFhcXsvwjxwj4k4)<br>
 > Kawoosh!
@@ -78,16 +78,15 @@ All blocks except Stargate Base can be buried in another block(i.e. they display
 ## Power draw
 [energy buffer](https://drive.google.com/open?id=15jpmQFqYQDwrs0JJ_HUh3bVeB3CBmDyJ)
 
-The gate itself can hold as much as 71.28 million RF when full upgraded with capacitor banks without upgrades it can only 25% of the max each upgrade adds 25% more storage maxed at 100%. This buffer can be charged by plugging ForgeEnergy-compatible cable at the base block of the Stargate
-
-Buffers are selected based of which buffer can handle required amount of energy, but the gate's buffer comes first. (as of aunis 1.9 only the gate has a buffer)
+The gate itself can hold as much as 71.28 million RF when fully upgraded with capacitor banks, without upgrades it can only 25% of the max each upgrade adds 25% more storage maxed at 100%. This buffer can be charged by plugging ForgeEnergy-compatible cable at the base block of the Stargate
 
 ### Maths behind energy draw
 See [here](Power-system).
 
 ## Upgrades
 ### Stargate Glyph Upgrade
-If you want to be able to make cross-dimensional dials, you'll need some half-ascended O'Neill's magic. Jk you just need **Stargate Glyph Upgrade**. Insert it into one of the four upgrade slots in the stargte GUI.
+If you want to be able to make dials to a milky way gate from a universe gate, you'll need**Stargate Glyph Upgrade and universe code crystal**. Insert them into two of the four upgrade slots in the stargate GUI.
+if you want to do the opposite you will need to insert a milky way address crystal and glyph upgrade crystal in two of the four slots in your universe gate and two DHD glyph upgrade crystals into the DHD GUI.
 
 Should look like this:
-> 
+> [Universe upgraded address](https://drive.google.com/open?id=1BuCHwALenuqmE2OsixhMxbB_a22TRKbp)
