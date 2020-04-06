@@ -7,7 +7,6 @@
 * Added Universe remote
 * Removed Ancient analyzer
 * Removed Fast dialer
-* Final Chevron no longer locks if the gate has insufficient power for wormhole
 
 ### Beta 1.8 - Nether update
 * Rewrote rendering, servers should no longer crash.
