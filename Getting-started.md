@@ -4,11 +4,12 @@
 
 So for Survival worlds I really recommend you getting some Nether portal blocking mod ([this](https://www.curseforge.com/minecraft/mc-mods/pams-portal-poof) for example) for a better experience.
 
-* Build Orlin's gate.
-* Go to the Nether with it.
-* Gather enough Quartz and Naquadah.
+* Build Orlin's gate,
+* Go to the Nether with it,
+* Gather enough Quartz and Naquadah,
+* Go back to Overworld using the **Earth's** address.
 
-**BEWARE**: Orlin's gate is only working for you to travel in and out. Two times. No more.
+**BEWARE** ~Ogre~: Orlin's gate is only working for you to travel in and out. Two times. No more.
 
 # Getting started with AUNIS (pre-1.8)
 
