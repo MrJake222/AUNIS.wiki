@@ -10,22 +10,19 @@ They can teleport you, your items and items thrown at it.
 * 9 *Stargate Chevron Blocks*
 * 1 *Stargate Base Block*
 
-They must be built as shown:
+They must be built as shown (replace Milky way gate blocks with universe gate blocks):
 > [[images/stargate_pattern_new.jpg]]<br>
 > As of *1.7*, this is the new default pattern(**Small** and **Medium**). For old one(aka **Large**), see [here](images/stargate_pattern.jpg).
 
 ## Merging
 When the Stargate is built properly, the proper model is being rendered instead of plain blocks. 
-> 
+> ![merged universe gate](https://drive.google.com/open?id=1lXuPIoZjCdOqorvaA05s4GOWNi3R4gpq)
 <br>
 Now, You'll need to read It's address.
 
 ## Stargate addressing system
 Stargate address consists of:
-* 6 main symbols
-* 1 cross-dimension symbol
-* 1 Code override symbol (for switching to and from the universe gate system)
-* Point of origin(dialed on the **DHD**)
+* 9 main symbols
 
 To open Stargate's GUI just right-click the base block.
 
@@ -88,5 +85,7 @@ See [here](Power-system).
 If you want to be able to make dials to a milky way gate from a universe gate, you'll need**Stargate Glyph Upgrade and universe code crystal**. Insert them into two of the four upgrade slots in the stargate GUI.
 if you want to do the opposite you will need to insert a milky way address crystal and glyph upgrade crystal in two of the four slots in your universe gate and two DHD glyph upgrade crystals into the DHD GUI.
 
-Should look like this:
-> [Universe upgraded address](https://drive.google.com/open?id=1BuCHwALenuqmE2OsixhMxbB_a22TRKbp)
+in the milky way gate it should look like this:
+> [Milky way gate with Universe address](https://drive.google.com/open?id=1BuCHwALenuqmE2OsixhMxbB_a22TRKbp)
+in the universe gate it should look like this:
+> [Universe gate with milky way address](https://drive.google.com/open?id=1j6h8KqqnzaHMjH3GpUkdtLvloY8M7f34)
