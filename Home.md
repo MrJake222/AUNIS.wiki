@@ -14,7 +14,7 @@ If you want to be able to craft items you must install the Thermal Expansion mod
 
 And I advise you to include **JEI** also. I won't be documenting craftings here.
 
-> Although mod only depends on **CoFHCore**, the machines are provided in the TE mod. The former only provides an wrapper to the IMC which I decided to use.
+> Although mod only depends on **CoFHCore**, the machines are provided in the TE mod. The former only provides a wrapper to the IMC which I decided to use.
 
 ## Mods and shaders used in the screenshots
 * Optifine + SEUS Renewed shaders
