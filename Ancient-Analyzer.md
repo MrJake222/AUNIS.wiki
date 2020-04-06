@@ -1,9 +1,9 @@
 # Ancient Analyzer
 
-As of Aunis version 1.9 the Ancient analyzer has been removed.
-
 > ![Ancient analyzer item](images/analyzer_ancient64.png)<br>
 > Ancient analyzer in-game
+
+> As of Aunis version 1.9 the Ancient analyzer has been removed.
 
 **Ancient analyzer** is used to read various parameters from all of ancient tech devices
 
