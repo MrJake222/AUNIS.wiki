@@ -1,7 +1,7 @@
 Universe dialer item:  
 [Remote item](https://drive.google.com/open?id=1m4URol2ftNb2q2XhpGMLUdPIb0bwQbKO)
 
-The Universe remote can be obtained from loot chests in ~~[Redacted]~~.
+The Universe remote can be obtained from loot chests in end cities.
 
 the Universe remote is more of a universal remote as it has many features.  
 Feature list:
