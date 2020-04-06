@@ -102,5 +102,7 @@ See [here](Power-system).
 If you want to be able to make cross-dimensional dials, you'll need some half-ascended O'Neill's magic. Jk you just need **Stargate Glyph Upgrade**. Insert it into one of the four upgrade slots in the stargte GUI.
 
 Should look like this:
+image outdated
 > [[images/stargate_gui_7.jpg]]
 > *Chevron seven is... engaged?*
+[updated image](https://drive.google.com/open?id=1j6h8KqqnzaHMjH3GpUkdtLvloY8M7f34)
