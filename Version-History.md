@@ -2,6 +2,12 @@
 
 > Here you can keep track of what has changed and seek for new releases.
 
+### Beta 1.9 - Universe update
+* Added Universe gate
+* Added Universe remote
+* Removed Ancient analyzer
+* Removed Fast dialer
+
 ### Beta 1.8 - Nether update
 * Rewrote rendering, servers should no longer crash.
 * Ring is now spinning only when dialing from OC. Accurately ;)
