@@ -38,6 +38,51 @@ Tries to close the gate.
 <br>`stargate_failure_*` can be one of: (**wrong_end**, **not_open**, **not_merged**).
 <br>`description` **description** of the failure.
 
+### Transport Rings
+* `isInGrid()`
+Checks if the Rings are in grid(i.e. have name and address).
+<br>**Returns**:
+<br>`isInGrid` boolean value
+
+* `getAddress()`
+Returns the address of attached rings.
+<br>**Returns**:
+<br>`address` integer address or `NOT_IN_GRID`
+
+* `getName()`
+Returns the name of attached rings.
+<br>**Returns**:
+<br>`name` string name or `NOT_IN_GRID`
+
+* `setAddress(address:number)`
+Sets the address for the attached rings. *Can only be used when the rings are in a grid. Otherwise use `setAddressAndName`*
+<br>**Returns**:
+<br>`result` `OK` or `DUPLICATE_ADDRESS`
+
+* `setName(name:string)`
+Sets the name for the attached rings. *Can only be used when the rings are in a grid. Otherwise use `setAddressAndName`*
+
+* `setAddressAndName(address:number, name:string)`
+Sets the address and the name for the attached rings and puts them in grid.
+<br>**Returns**:
+<br>`result` `OK` or `DUPLICATE_ADDRESS`
+
+* `getAvailableRings()`
+Gets the rings to which attached platform can connect.
+<br>**Returns**:
+<br>`map` address to name mapping
+
+* `getAvailableRingsAddresses()`
+Gets the rings to which attached platform can connect(only addresses).
+<br>**Returns**:
+<br>`list` list of addresses
+
+* `attemptTransportTo(address:number)`
+Attempts to transport the player to given address.
+<br>**Returns**:
+<br>`result` can be one of: [`OK`, `BUSY`, `BUSY_TARGET`, `OBSTRUCTED`, `OBSTRUCTED_TARGET`, `NO_SUCH_ADDRESS`]
+
+
 ## Signals
 Some of AUNIS blocks generate signals. Most of methods are aimed to be **non-blocking**, so you'll need **callbacks** to be able to properly drive a Stargate for example. Here is the list of blocks and signals they emit.
 
@@ -87,7 +132,18 @@ Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i
 <br>Emmited when Stargate fails to open, either on `engageGate` or BRB press.
 
 * `stargate_traveler(address: string, caller: boolean, inbound: boolean, player: boolean)`
-<br>**Parameters**:
 <br>Emmited when Stargate receives on transmits matter.
+<br>**Parameters**:
 <br>`inbound` the **Entity** is travelling from the other end.
 <br>`player` the **Entity** is a **EntityPlayerMP**(could be item, animal, minecart, arrow...).
+
+### Transport Rings
+* `transportrings_teleport_start(address: string, caller: boolean, initiating: boolean)`
+<br>Emmited when Rings start the teleport animation.
+<br>**Parameters**:
+<br>`initiating` true if attached platform initiated the connection.
+
+* `transportrings_teleport_finished(address: string, caller: boolean, initiating: boolean)`
+<br>Emmited when Rings finish the teleport animation.
+<br>**Parameters**:
+<br>`initiating` true if attached platform initiated the connection.
