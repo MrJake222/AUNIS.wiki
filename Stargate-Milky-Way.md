@@ -69,8 +69,6 @@ When you finally hit this Bright Red Button and the horizon stabilizes itself, y
 > [[images/stargate_open.jpg]]<br>
 > Kawoosh!
 
-~~~> My far-future plan on this one are integrating OpenComputers support and an old-fashioned way, SGC-style dialing. The slow-spinning ring, chevrons lockin, Walter talkin... Ahh the nostalgy. Someday, my friends, someday.~~~
-
 ## Camo blocks
 > [[images/stargate_camo.jpg]]<br>
 > *Camouflage!*
@@ -82,6 +80,7 @@ Image outdated
 > [[images/stargate_capacity.jpg]]
 > Giant capacitor, eh?<br>
 > Indeed.
+
 [New energy buffer](https://drive.google.com/open?id=15jpmQFqYQDwrs0JJ_HUh3bVeB3CBmDyJ)
 
 There are two ways of powering the Stargate:
