@@ -76,7 +76,6 @@ When you finally hit this Bright Red Button and the horizon stabilizes itself, y
 All blocks except Stargate Base can be buried in another block(i.e. they display the other block's model). To do this, you need to right-click with the block held on the block you want to bury. Slabs and double slabs now working! (1.4-beta)
 
 ## Power draw
-Image outdated
 > [[images/stargate_capacity.jpg]]
 > Giant capacitor, eh?<br>
 > Indeed.
