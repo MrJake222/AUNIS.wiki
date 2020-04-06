@@ -14,16 +14,16 @@
 > Insert the base block inside.
 
 ## Means of operation
-1. charge the gate however you deem fit
-2. activate the gate with a redstone signal
-3. enter the wormhole
-4. gather you Naquadah
+1. Charge the gate however you deem fit
+2. Activate the gate with a redstone signal
+3. Enter the wormhole
+4. Gather your Naquadah
 
 To return to the overworld:
-1. go back to the gate you arrived at
-2. dial the SGC
-3. push the BRB
-4. enter the wormhole (you will exit the wormhole at the last Orlin gate that was used in the world)
+1. Go back to the gate you arrived at
+2. Dial [Earth](https://stargate.fandom.com/wiki/Earth#cite_note-5)
+3. Push the BRB
+4. Enter the wormhole (you will exit the wormhole at the last Orlin gate that was used in the world)
 
 > [[images/stargate_orlin_active.jpg]]<br>
 > And jump...
