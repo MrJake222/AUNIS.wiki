@@ -12,8 +12,8 @@ Feature list:
 how to use:
 * To dial a nearby gate with the remote scroll to the desired address and Right-click.
 * To save an address put the remote in the item slot in the universe address tab in the stargate GUI
-* To dial a saved address switch to the memory mode, scroll to the desired address and Right-click
-* Having second thoughts on dialing your friend's gate? no worries to cancel dialing a gate at any time use the keybind (default is k)
+* To dial a saved address switch to the `memory` mode, scroll to the desired address and Right-click
+* Having second thoughts on dialing your friend's gate? no worries to cancel dialing a gate at any time use the keybind (default is `k`)
 * To deactivate a wormhole gate from the entry side right-click
 * To deactivate a wormhole from the exit side you can not
 * To send an OC message press `O` and enter the relevant information
