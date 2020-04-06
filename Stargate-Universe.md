@@ -87,5 +87,6 @@ if you want to do the opposite you will need to insert a milky way address cryst
 
 in the milky way gate it should look like this:
 > [Milky way gate with Universe address](https://drive.google.com/open?id=1BuCHwALenuqmE2OsixhMxbB_a22TRKbp)
-in the universe gate it should look like this:
+
+in the universe gate it should look like this:  
 > [Universe gate with milky way address](https://drive.google.com/open?id=1j6h8KqqnzaHMjH3GpUkdtLvloY8M7f34)
