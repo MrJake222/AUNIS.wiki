@@ -1,8 +1,7 @@
 # Stargate
 
-**Stargates** are main structure added by this mod.
+**Stargates** are the main structure added by this mod.
 They can teleport you, your items and items thrown at it.
-> This page is mainly for Milky Way style gates but some of the information apply globally. This is a subject to change. From 1.6 Orlin gates are available, see [here](Stargate-Orlin).
 
 ## Building
 **Stargates** are big multiblock structures that consists of(Default small variant):
@@ -57,7 +56,7 @@ Keep in mind that the *event horizon* and the *unstable vortex* a.k.a *Kawoosh* 
 Currently, there are two viable options, The [Universe remote](Universe-remote) and the [OpenComputers](OpenComputers-integration) way. Here, we'll discuss the first one.
 > 
 
-So now, go find the remote in a ~~[REDACTED]~~.
+So now, go find the remote in an End city.
 
 Universe remote dialing procedure is described on the [Universe remote](Universe-remote) page.
 
