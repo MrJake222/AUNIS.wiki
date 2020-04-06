@@ -25,7 +25,7 @@ In the first part you'll see 4 item slots. The first item you will need to place
 
 Let's start with the **Milky Way** one. Once you've inserted said crystal into any of the 4 slots you'll notice a **tab** appeared on the left-hand side of the GUI. When you click on this tab you will be faced with the Milky Way address tab.
 
-> [[images/stargate_milkyway_tab.jpg]]<br>
+> [[images/stargate_gui_milkyway_tab.jpg]]<br>
 > Milky Way address tab.
 
 In this tab there will be an item slot where you can put a [Notebook Page](Notebook-Page) to record the address of this gate. Two of the other slots will be used for the other two address types (**Universe** and **Pegasus**) and the last of the 4 slots will, of course, be used for the **Stargate Glyph Crystal** upgrade.
