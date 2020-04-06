@@ -63,8 +63,8 @@ All blocks except Stargate Base can be buried in another block(i.e. they display
 
 ## Power draw
 > [[images/stargate_capacity.jpg]]<br>
-> Giant capacitor, eh?
-> Indeed.
+> Giant capacitor?<br>
+> *Indeed.*
 
 There are two ways of powering the Stargate:
 * Internal gate buffer,
