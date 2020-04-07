@@ -38,6 +38,21 @@ Tries to close the gate.
 <br>`stargate_failure_*` can be one of: (**wrong_end**, **not_open**, **not_merged**).
 <br>`description` **description** of the failure.
 
+* `getEnergyStored()`
+Gets the amount of energy stored by the Gate.
+<br>**Returns**:
+<br>`energy` Amount of energy stored, in RF.
+
+* `getMaxEnergyStored()`
+Gets the electrical capacity of the Gate.
+<br>**Returns**:
+<br>`maxEnergy` Amount of energy that can be stored i.e. capacity, in RF.
+
+* `getCapacitorsInstalled()`
+Gets the amount of Capacitor Banks installed in the Gate.
+<br>**Returns**:
+<br>`capacitorCount` Capacitor count, 0-3.
+
 ### Transport Rings
 * `isInGrid()`
 Checks if the Rings are in grid(i.e. have name and address).
