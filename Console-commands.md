@@ -2,8 +2,13 @@
 
 > [] means optional argument, () means required argument.
 
-* _/sgquery_ [dimID]<br>
-Querying all Stargates in the world.
+* _/sgquery_ [(x y z) (x y z)] [dim=dimId] [map=mapName] [id=idNum]<br>
+Queries all Stargates in worlds.<br>
+**Parameters:**<br>
+`[(x y z) (x y z)]` Starting and ending coords of the query,<br>
+`dimId` Numerical ID of the dimension you want to get Stargates for,<br>
+`mapName` Name of the map you want the addresses in. Not giving this parameter would result in only coordinates being shown. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
+`idNum` You can limit the displayed list to one Stargate by setting this to the index shown in front of each result.<br>
 
 * _/sgcloseall_ [world or "force"] ["force"]<br>
 Closing all gates in world/dimension.<br>
