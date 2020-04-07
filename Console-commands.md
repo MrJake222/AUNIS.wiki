@@ -2,27 +2,39 @@
 
 > [] means optional argument, () means required argument.
 
-* _/sgquery_ [(x y z) (x y z)] [dim=dimId] [map=mapName] [id=idNum]<br>
+* _/sgquery_ [`help`][(x y z) (x y z)] [dim=dimId] [map=mapName] [id=idNum]<br>
 Queries all Stargates in worlds.<br>
 **Parameters:**<br>
+`help` For in-game help,<br>
 `[(x y z) (x y z)]` Starting and ending coords of the query,<br>
 `dimId` Numerical ID of the dimension you want to get Stargates for,<br>
 `mapName` Name of the map you want the addresses in. Not giving this parameter would result in only coordinates being shown. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
 `idNum` You can limit the displayed list to one Stargate by setting this to the index shown in front of each result.<br>
 
-* _/sgcloseall_ [world or "force"] ["force"]<br>
-Closing all gates in world/dimension.<br>
-World can be "world" to limit closing to the current player's dimension, a dimension id or can be skipped for no dimension limit. You can force close the not initiating gates from *1.8*.
+* _/sgcloseall_ [`help`][(x y z) (x y z)] [dim=dimId] <br>
+Closes all Stargates.<br>
+**Parameters:**<br>
+`help` For in-game help,<br>
+`[(x y z) (x y z)]` Starting and ending coords of the query,<br>
+`dimId` Numerical ID of the dimension you want to get Stargates for, or `current`,<br>
 
-* _/sggivepage_ (glyph)x6 [7th or biome] [biome]<br>
-Gives the player a Notebook Page with given address and biome color. Glyphs should be space-separated and given in english. **If glyph name contains space it should be written with a "-".** The "biome" argument determines the color of the *paths* on the item. Possible values:<br>
-[[images/page_biome_values.jpg]]<br>
+* _/sggivepage_ (player) (map=mapName) [biome=biomeName] (Symbol)x8/6<br>
+Gives the player a Notebook Page with given address and biome color. Glyphs should be space-separated and given in English. **If glyph name contains space it should be written with a "-".**<br>
+**Parameters:**<br>
+`player` Vanilla player selector or name,<br>
+`mapName` Name of the map you want the addresses in. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
+`biome` Determines the color of the *paths* on the item.<br>
+> [[images/page_biome_values.jpg]]<br>
+>  Possible `biome` values.
 
-* _/sgsetaddress (glyph)x7<br>
-Sets the gate's address to given value. The player should be pointing at the Stargate Base to be able to perform the command. Glyphs should be space-separated and given in english. **If glyph name contains space it should be written with a "-".**
+* _/sgsetaddress_ (x y z) (map=mapName) (Symbol)x8<br>
+Sets the gate's address to given value. Glyphs should be space-separated and given in English. **If glyph name contains space it should be written with a "-".**
+**Parameters:**<br>
+`(x y z)` Coordinates of the Base block, can be offsetted with `~`<br>
+`mapName` Name of the map you want the addresses in. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
 
 * _/sgprepare_<br>
-**PLEASE DON'T USE IT ON YOUR VALUABLE WORLDS IT'LL BRICK THEMB**<br>
+**PLEASE DON'T USE IT ON YOUR VALUABLE WORLDS IT'LL BRICK THEM**<br>
 Prepares the targeted(looking at) TileEntity to be saved as a structure. Currently supported blocks:
   * Stargate Base - removes it's address.
 
