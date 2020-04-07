@@ -130,6 +130,8 @@ Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i
 
 * `stargate_failed(address: string, caller: boolean)`
 <br>Emmited when Stargate fails to open, either on `engageGate` or BRB press.
+<br>**Parameters**:
+<br>`reason` the reason why the gate failed. Can be one of [`not_enough_power`, `address_malformed`, `aborted`(Universe Dialer)].
 
 * `stargate_traveler(address: string, caller: boolean, inbound: boolean, player: boolean)`
 <br>Emmited when Stargate receives on transmits matter.
