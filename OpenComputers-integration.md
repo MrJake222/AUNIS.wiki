@@ -152,7 +152,7 @@ Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i
 <br>Emmited when Stargate receives on transmits matter.
 <br>**Parameters**:
 <br>`inbound` the **Entity** is travelling from the other end.
-<br>`player` the **Entity** is a **EntityPlayerMP**(could be item, animal, minecart, arrow...).
+<br>`player` the **Entity** is a **EntityPlayerMP** rather than: item, animal, minecart, arrow...
 
 ### Transport Rings
 * `transportrings_teleport_start(address: string, caller: boolean, initiating: boolean)`
