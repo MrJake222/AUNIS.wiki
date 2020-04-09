@@ -13,11 +13,17 @@ Check out this [gist](https://gist.github.com/MrJake222/c4f8eab50dd91e8b133a8d51
 List of methods some **TileEntites** support
 
 ### Stargate Base
+* `getGateType()`
+<br>**Returns**:
+<br>`GateType` (`"MILKYWAY"`, ~~`"PEGASUS"`~~, `"UNIVERSE"`)
+
 * `engageSymbol(symbolName:string or symbolIndex:number): table`
 Spins the ring to the given symbol and engages/locks it.
 <br>**Parameters**:
 <br>`symbolName` is the **name** of the **symbol** to be engaged.
-<br>`symbolIndex` is the **index** of the **symbol** to be engaged. See [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/EnumSymbol.java).
+<br>`symbolIndex` is the **index** of the **symbol** to be engaged. See [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolMilkyWayEnum.java)
+, [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolPegasusEnum.java)
+ or [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolUniverseEnum.java).
 <br>**Returns**:
 <br>`status` If **null**, command failed, otherwise *"stargate_spin"*.
 <br>`stargate_failure_*` Name of the failure (**busy**, **full**, **contains**, **not_merged**).
