@@ -15,7 +15,12 @@ List of methods some **TileEntites** support
 ### Stargate Base
 * `getGateType()`
 <br>**Returns**:
-<br>`GateType` (`"MILKYWAY"`, ~~`"PEGASUS"`~~, `"UNIVERSE"`)
+<br>`gateType` Can be one of: [`MILKYWAY`, ~`PEGASUS`~*Not yet...*, `UNIVERSE`]
+
+* `getGateStatus()`
+<br>**Returns**:
+<br>`gateStatus` Can be one of: [`not_merged`, `open`, `idle`, `dialing`, `dialing_computer`, `unstable`, `failing`]
+<br>`openState` When `gateStatus` is `open` this parameter is `true` for the initiating gate and `false` on the receiving one.
 
 * `engageSymbol(symbolName:string or symbolIndex:number): table`
 Spins the ring to the given symbol and engages/locks it.
