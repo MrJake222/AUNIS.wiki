@@ -26,9 +26,7 @@ List of methods some **TileEntites** support
 Spins the ring to the given symbol and engages/locks it.
 <br>**Parameters**:
 <br>`symbolName` is the **name** of the **symbol** to be engaged.
-<br>`symbolIndex` is the **index** of the **symbol** to be engaged. See [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolMilkyWayEnum.java)
-, [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolPegasusEnum.java)
- or [here](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolUniverseEnum.java).
+<br>`symbolIndex` is the **index** of the **symbol** to be engaged. See:  [Mliky Way Symbols](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolMilkyWayEnum.java) , [Pegasus Symbols](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolPegasusEnum.java), [Universe Symbols](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/stargate/network/SymbolUniverseEnum.java).
 <br>**Returns**:
 <br>`status` If **null**, command failed, otherwise *"stargate_spin"*.
 <br>`stargate_failure_*` Name of the failure (**busy**, **full**, **contains**, **not_merged**).
@@ -109,6 +107,51 @@ Attempts to transport the player to given address.
 <br>`result` can be one of: [`OK`, `BUSY`, `BUSY_TARGET`, `OBSTRUCTED`, `OBSTRUCTED_TARGET`, `NO_SUCH_ADDRESS`]
 
 
+### Beamer
+* `isActive()`
+Checks if the Beamer is active(i.e. the *beam* is rendered)
+<br>**Returns**:
+<br>`isActive` boolean value
+
+* `setActive(isActive:boolean)`
+Sets the Beamer active flag. ***Only effective when Redstone Control is set to Ignore.*** Changing the Redstone Mode clears this flag.
+<br>**Parameters**:
+<br>`isActive` boolean value
+
+* `start()`
+Equivalent to calling `setActive(true)`
+
+* `start()`
+Equivalent to calling `setActive(true)`
+
+* `getBeamerMode()`
+<br>**Returns**:
+<br>`beamerMode` i.e. the type of crystal that is installed. Can be one of [`power`, `fluid`, `items`, `none`]
+
+* `getBeamerRole()`
+<br>**Returns**:
+<br>`beamerRole` Can be one of [`transmit`, `receive`, `disabled`]
+
+* `getBeamerStatus()`
+<br>**Returns**:
+<br>`beamerStatus` See [BeamerStatusEnum](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/beamer/BeamerStatusEnum.java).
+
+* `getBufferStored()`
+The result is depending on the current *Mode* being set.
+<br>**Returns**:
+  * `POWER`: `energyStored`,
+  * `FLUID`: `fluidAmount`, `fluidName`,
+  * `ITEMS`: Array of Name-Amount mappings,
+  * `NONE`: "no_mode_set".
+
+* `getBufferCapacity()`
+The result is depending on the current *Mode* being set.
+<br>**Returns**:
+  * `POWER`: `maxEnergyStored`,
+  * `FLUID`: `capacity`,
+  * `ITEMS`: Array of Name-MaxStackSize mappings,
+  * `NONE`: "no_mode_set".
+
 ## Signals
 Some of AUNIS blocks generate signals. Most of methods are aimed to be **non-blocking**, so you'll need **callbacks** to be able to properly drive a Stargate for example. Here is the list of blocks and signals they emit.
 
@@ -175,3 +218,10 @@ Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i
 <br>Emmited when Rings finish the teleport animation.
 <br>**Parameters**:
 <br>`initiating` true if attached platform initiated the connection.
+
+### Beamer
+* `beamer_started`
+<br>Emmited when the Beamer starts being active.
+
+* `beamer_stopped`
+<br>Emmited when the Beamer stops being active.
