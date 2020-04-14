@@ -121,8 +121,8 @@ Sets the Beamer active flag. ***Only effective when Redstone Control is set to I
 * `start()`
 Equivalent to calling `setActive(true)`
 
-* `start()`
-Equivalent to calling `setActive(true)`
+* `stop()`
+Equivalent to calling `setActive(false)`
 
 * `getBeamerMode()`
 <br>**Returns**:
