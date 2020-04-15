@@ -21,6 +21,8 @@ List of methods some **TileEntites** support
 <br>**Returns**:
 <br>`gateStatus` Can be one of: [`not_merged`, `open`, `idle`, `dialing`, `dialing_computer`, `unstable`, `failing`]
 <br>`openState` When `gateStatus` is `open` this parameter is `true` for the initiating gate and `false` on the receiving one.
+<br>`dialing` is when therebis a delay after pressing the Glyph on the DHD and the actual chevron locking
+<br>`dialing_computer` is when you spin the gate/ring with a computer, and it returns to idle after the spin finishes
 
 * `engageSymbol(symbolName:string or symbolIndex:number): table`
 Spins the ring to the given symbol and engages/locks it.
