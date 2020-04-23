@@ -24,6 +24,17 @@ List of methods some **TileEntites** support
 <br>`dialing` is when therebis a delay after pressing the Glyph on the DHD and the actual chevron locking.
 <br>`dialing_computer` is when you spin the gate/ring with a computer, and it returns to idle after the spin finishes.
 
+* `getEnergyRequiredToDial(symbols... or symbols:array)`
+Gets the energy required to dial specified gate. ***From Aunis 1.9.6.***
+<br>**Parameters**:
+<br>`symbols...` Symbols as subsequent parameters,
+<br>`symbols:array` Symbols as an array.
+<br>*Point of Origin is added automatically if not present*
+<br>**Returns**:
+<br>`not_merged` Gate's not merged (duh), or
+<br>`address_malformed` (No such gate, target gate busy, address contains less than 7 symbols), or
+<br>`energyMap` Map (aka array in Lua) with 3 indexes: [`open`(open cost, in RF), `keepAlive`(sustain cost, in RF/t), `canOpen`(if the stored power is enough to open the wormhole, boolean)]
+
 * `engageSymbol(symbolName:string or symbolIndex:number): table`
 Spins the ring to the given symbol and engages/locks it.
 <br>**Parameters**:
