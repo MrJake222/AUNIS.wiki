@@ -32,7 +32,7 @@ Gets the energy required to dial specified gate. ***From Aunis 1.9.6.***
 <br>*Point of Origin is added automatically if not present*
 <br>**Returns**:
 <br>`not_merged` Gate's not merged (duh), or
-<br>`address_malformed` (No such gate, target gate busy, address contains less than 7 symbols), or
+<br>`address_malformed` (No such gate, address contains less than 7 symbols), or
 <br>`energyMap` Map (aka array in Lua) with 3 indexes: [`open`(open cost, in RF), `keepAlive`(sustain cost, in RF/t), `canOpen`(if the stored power is enough to open the wormhole, boolean)]
 
 * `engageSymbol(symbolName:string or symbolIndex:number): table`
