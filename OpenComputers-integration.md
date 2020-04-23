@@ -199,18 +199,27 @@ Emmited when a glyph is pressed on a DHD while the computer is attached to the G
 Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
 <br>**Parameters**:
 <br>`dialedAddressSize` how many symbols dialing site pressed on the **DHD** (or computer).
-
 * `stargate_open(address: string, caller: boolean, isInitiating: boolean)`
-Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
+Emmited when Stargate starts to open, but isn't stable yet (see `stargate_wormhole_stabilized`).
 <br>**Parameters**:
 <br>`isInitiating` if the gate is being opened from this end.
 
-* `stargate_close(address: string, caller: boolean)`
-Emmited when Stargate was dialed from another Gate but hasn't been engaged yet(i.e. BRB not pressed).
+* `stargate_close(address: string, caller: boolean, reason: string)`
+Emmited when Stargate starts to close, but isn't fully closed yet (see `stargate_wormhole_closed_fully`).
 <br>**Parameters**:
 <br>`reason` the reason why the gate closed. Can be one of [`requested`, `connection_lost`, `out_of_power`, `command`].
 
-* `stargate_failed(address: string, caller: boolean)`
+* `stargate_wormhole_stabilized(address: string, caller: boolean, isInitiating: boolean)`
+Emmited when Stargate wormhole is stable and can transport players/entities/OC messages.
+<br>**Parameters**:
+<br>`isInitiating` if the gate is being opened from this end.
+
+* `stargate_wormhole_closed_fully(address: string, caller: boolean, isInitiating: boolean)`
+Emmited when Stargate wormhole disappears completely.
+<br>**Parameters**:
+<br>`isInitiating` if the gate is being opened from this end.
+
+* `stargate_failed(address: string, caller: boolean, reason: string)`
 <br>Emmited when Stargate fails to open, either on `engageGate` or BRB press.
 <br>**Parameters**:
 <br>`reason` the reason why the gate failed. Can be one of [`not_enough_power`, `address_malformed`, `aborted`(Universe Dialer)].
