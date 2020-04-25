@@ -145,6 +145,15 @@ Equivalent to calling `setActive(false)`
 <br>**Returns**:
 <br>`beamerRole` Can be one of [`transmit`, `receive`, `disabled`]
 
+* `setBeamerRole(beamerRole: string)`
+<br>**Parameters**:
+<br>`beamerRole` Can be one of [`transmit`, `receive`, `disabled`].
+
+* `toggleBeamerRole()`
+Toggles between Transmit and Receive. Returns an error when the beamer is disabled.
+<br>**Returns**:
+<br>`beamerRole` Role after the change. Can be one of [`transmit`, `receive`, `err_beamer_disabled`].
+
 * `getBeamerStatus()`
 <br>**Returns**:
 <br>`beamerStatus` See [BeamerStatusEnum](https://github.com/MrJake222/AUNIS/blob/master/src/main/java/mrjake/aunis/beamer/BeamerStatusEnum.java).
