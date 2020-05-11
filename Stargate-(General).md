@@ -87,3 +87,6 @@ There are 3 of these. You'll need those to see other addressing spaces of the ga
 * Milky Way Glyphs Upgrade
 * Pegasus Glyphs Upgrade
 * Universe Glyphs Upgrade
+
+## Breaking the gate
+to break any gate blocks to get them back you will need to use a diamond pickaxe (or a pickaxe that is able to mine obsidian)
