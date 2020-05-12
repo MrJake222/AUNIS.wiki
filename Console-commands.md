@@ -2,10 +2,11 @@
 
 > [] means optional argument, () means required argument.
 
-* _/sgquery_ [`help`][(x y z) (x y z)] [dim=dimId] [map=mapName] [id=idNum]<br>
+* _/sgquery_ [`help`][(x y z) (x y z)] [dim=dimId] [map=mapName] [id=idNum] [page]<br>
 Queries all Stargates in worlds.<br>
 **Parameters:**<br>
 `help` For in-game help,<br>
+`page` To give user the page (requires `id`, `map` to be present) ***upcoming***,<br>
 `[(x y z) (x y z)]` Starting and ending coords of the query,<br>
 `dimId` Numerical ID of the dimension you want to get Stargates for,<br>
 `mapName` Name of the map you want the addresses in. Not giving this parameter would result in only coordinates being shown. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
