@@ -233,11 +233,12 @@ Emmited when Stargate wormhole disappears completely.
 <br>**Parameters**:
 <br>`reason` the reason why the gate failed. Can be one of [`not_enough_power`, `address_malformed`, `aborted`(Universe Dialer)].
 
-* `stargate_traveler(address: string, caller: boolean, inbound: boolean, player: boolean)`
+* `stargate_traveler(address: string, caller: boolean, inbound: boolean, isPlayer: boolean, entityClass: string)`
 <br>Emmited when Stargate receives on transmits matter.
 <br>**Parameters**:
 <br>`inbound` the **Entity** is travelling from the other end.
-<br>`player` the **Entity** is a **EntityPlayerMP** rather than: item, animal, minecart, arrow...
+<br>`isPlayer` the **Entity** is a **EntityPlayerMP** rather than: item, animal, minecart, arrow...
+<br>`entityClass` the **Entity**'s class name. For ex. `EntityPlayerMP`, `EntityItem`, `EntityTippedArrow`.
 
 ### Transport Rings
 * `transportrings_teleport_start(address: string, caller: boolean, initiating: boolean)`
