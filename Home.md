@@ -3,7 +3,7 @@
 > This wiki is a stub. Any help in expanding it is appreciated.
 
 * *Have you ever craved a realistic Stargate Minecraft Mod?*
-* *Did you always wanted detailed models, decent animations and textures?*
+* *Have you always wanted detailed models, decent animations and textures?*
 
 *If yes, this mod is for you!*<br>
 [Getting started](Getting-started)
