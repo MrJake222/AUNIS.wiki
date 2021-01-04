@@ -29,10 +29,13 @@ Gives the player a Notebook Page with given address and biome color. Glyphs shou
 >  Possible `biome` values.
 
 * _/sgsetaddress_ (x y z) (map=mapName) (Symbol)x8<br>
-Sets the gate's address to given value. Glyphs should be space-separated and given in English. **If glyph name contains space it should be written with a "-".**
+Sets the gate's address to given value. Glyphs should be space-separated and given in English (case-insensitive). **If glyph name contains space it should be written with a "-".**<br>
 **Parameters:**<br>
 `(x y z)` Coordinates of the Base block, can be offsetted with `~`<br>
 `mapName` Name of the map you want the addresses in. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
+**Examples:**<br>
+`/sgsetaddress -786 4 -477 map=milkyway scorpius crater triangulum capricornus sextans sculptor aries corona-australis`<br>
+`/sgsetaddress -786 4 -477 map=universe 1 2 3 4 5 6 7 8` *(since `1.9.12`, before use G1, G2...)*<br>
 
 * _/sgprepare_<br>
 **PLEASE DON'T USE IT ON YOUR VALUABLE WORLDS IT'LL BRICK THEM**<br>
