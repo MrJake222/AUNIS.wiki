@@ -1,4 +1,5 @@
-## [Information](Home)
+## Information
+* [Main](Home)
 * [Getting started](Getting-started)
 * [Silicon Blends](Silicon-Blends)
 * [Power system](Power-system)
