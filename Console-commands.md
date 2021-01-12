@@ -6,7 +6,7 @@
 Queries all Stargates in worlds.<br>
 **Parameters:**<br>
 `help` For in-game help,<br>
-`page` To give user the page (requires `id`, `map` to be present) ***upcoming***,<br>
+~~`page`~~*(pre 1.9.12)*, `givePage[=quantity]`*(1.9.12+)* To give user one page (or `quantity` pages), (requires `id`, `map` to be present),<br>
 `[(x y z) (x y z)]` Starting and ending coords of the query,<br>
 `dimId` Numerical ID of the dimension you want to get Stargates for,<br>
 `mapName` Name of the map you want the addresses in. Not giving this parameter would result in only coordinates being shown. Can be one of [`milkyway`, `pegasus`, `universe`],<br>
