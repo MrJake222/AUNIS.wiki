@@ -2,16 +2,18 @@
 > [[images/page_notebook.jpg]]<br>
 > *Dual wielding!*
 
-**Notebook Page** is a convenient way of keeping track of your gates. They hold 6 or 7 glyphs and they display a *Point of Origin* not to confuse newcomers.
+**Notebook Page** is a convenient way of keeping track of your gates. They hold 6 or 8 glyphs ~~and they display a *Point of Origin* not to confuse newcomers.~~ (hope the newcomers are familiar with the show :p).
 
 ## Operation
 First, you need to craft it.
 > [[images/page_notebook_crafting.jpg]]<br>
 > Notebook Page crafting
 
-Then, you right-click a *Stargate Base Block* which address you want to save. If your gate has an [Stargate Glyph Upgrade](Stargate#stargate-glyph-upgrade), you'll save 7 symbols. If not, then only 6. You can click again after installing an upgrade to update the Page.<br><br>
+Then, you enter a nice GUI and open the right tab. If your gate has an [Stargate Glyph Upgrade](Stargate#stargate-glyph-upgrade), you'll save 8 symbols. If not, then only 6. You can insert it again to update the address. You can merge Pages into a [**Notebook**](Notebook)!
+> [[images/page_notebook_in_tab.jpg]]<br>
+> Notebook Page usage
 
-You can rename it in the Anvil if you want.
+If you press R (by default) a rename gui will appear.
 
 ## Colors
 > [[images/page_notebook_colors.jpg]]<br>
