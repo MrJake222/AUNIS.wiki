@@ -15,6 +15,10 @@ Then, you enter a nice GUI and open the right tab. If your gate has an [Stargate
 
 If you press R (by default) a rename gui will appear.
 
+For 4:3 monitors there is a narrowing option available in the config (for 4:3 monitors recommended value is 0.2)
+> [[images/page_notebook_narrowed.jpg]]<br>
+> *Dual wielding!*
+
 ## Colors
 > [[images/page_notebook_colors.jpg]]<br>
 > *Colorful!*
