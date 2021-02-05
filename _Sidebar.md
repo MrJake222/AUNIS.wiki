@@ -5,6 +5,7 @@
 * [Power system](Power-system)
 * [OpenComputers integration](OpenComputers-integration)
 * [Console commands](Console-commands)
+* [Version history](Version-History)
 
 ## Stargates
 * [Stargates (General)](Stargate-(General))
