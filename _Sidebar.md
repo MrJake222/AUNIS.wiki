@@ -14,14 +14,14 @@
 * [Dial Home Device (DHD)](Dial-Home-Device-(DHD))
 * [Beamers](Beamers)
 
-## Transport Rings
-* [Transport Rings](Transport-Rings)
-
-## Items
-* [~~Ancient Analyzer~~](Ancient-Analyzer)
+## Address saving
 * [Mysterious Page](Mysterious-Page)
 * [Notebook Page](Notebook-Page)
+* [Notebook](Notebook)
 * [Universe Dialer](Universe-Dialer)
+
+## Transport Rings
+* [Transport Rings](Transport-Rings)
 
 ## Configuration [WIP]
 * [Dimension configuration](Dimension-Config)
