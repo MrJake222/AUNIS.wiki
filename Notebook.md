@@ -16,4 +16,4 @@ Crafting is pretty straightforward. *≥2 pages* is a notebook. Also adding an a
 ## Usage
 Switching around addresses is done either while holding *Left Shift* (by default) and scrolling the mouse wheel or using special keys (not defined by default, see *Controls*). Removing and moving addresses around is done via a Gui (press R to open it).
 > [[images/notebook_gui.jpg]]<br>
-> Nice!
+> Keep in mind removing gives back you a page with that address.
