@@ -6,7 +6,7 @@
 
 ## Operation
 First, you need to craft it.
-> [[images/page_notebook_crafting.jpg]]<br>
+> [[images/page_notebook_crafting.jpg]][[images/page_notebook_crafting_dupes.jpg]]<br>
 > Notebook Page crafting
 
 Then, you enter a nice GUI and open the right tab. If your gate has an [Stargate Glyph Upgrade](Stargate#stargate-glyph-upgrade), you'll save 8 symbols. If not, then only 6. You can insert it again to update the address. You can merge Pages into a [**Notebook**](Notebook)!
