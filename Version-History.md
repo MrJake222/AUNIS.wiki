@@ -1,10 +1,12 @@
 # Version History
 
-> Here you can keep track of what has changed and seek for new releases.
+> Here you can keep track of what has changed and seek for new releases.<br>
+> *Only general outline here (see Curse for better changelog)*
 
 ### Beta 1.9 - Universe update
 * Added Universe gate
 * Added Universe remote
+* Added Beamers
 * Removed Ancient analyzer
 * Removed Fast dialer
 
