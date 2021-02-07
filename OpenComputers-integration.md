@@ -265,3 +265,6 @@ Emmited when Stargate wormhole disappears completely.
 
 * `beamer_stopped`
 <br>Emmited when the Beamer stops being active.
+
+* `beamer_transfers` (since `1.9.12`)
+<br>Emmited every second (configurable) when the Beamer transfers something. It returns an associative array of key(`power` or fluid/item display name) and value(number of things transferred). See [this gist](https://gist.github.com/MrJake222/30a3bc57a2a3657d8682bbd858e024c0) for a simple program counting all transfers.
