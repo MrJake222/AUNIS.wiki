@@ -143,11 +143,19 @@ Equivalent to calling `setActive(false)`
 
 * `getBeamerRole()`
 <br>**Returns**:
-<br>`beamerRole` Can be one of [`transmit`, `receive`, `disabled`]
+<br>`beamerRole` Can be one of [`transmit`, `receive`, `disabled`].
 
 * `setBeamerRole(beamerRole: string)`
 <br>**Parameters**:
 <br>`beamerRole` Can be one of [`transmit`, `receive`, `disabled`].
+
+* `getBeamerRedstoneMode()`
+<br>**Returns**:
+<br>`redstoneMode` Can be one of [`auto`, `on_high`, `on_low`, `ignored`].
+
+* `setBeamerRedstoneMode(redstoneMode: string)`
+<br>**Parameters**:
+<br>`redstoneMode` Can be one of [`auto`, `on_high`, `on_low`, `ignored`].
 
 * `toggleBeamerRole()`
 Toggles between Transmit and Receive. Returns an error when the beamer is disabled.
