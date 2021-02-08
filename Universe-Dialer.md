@@ -2,7 +2,9 @@
 > [[images/universe_dialer.jpg]]<br>
 > *Dial the gate, Eli!*
 
-Currently Universe Dialer can only be obtained from a loot chests in end city.
+## Crafting
+> [[images/universe_dialer_crafting.jpg]]<br>
+> Universe Dialer can be crafted or obtained from a loot chests in **End Cities**.
 
 ## Usage
 The Universe Dialer is more of a universal remote as it has many features:
