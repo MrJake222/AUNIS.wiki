@@ -2,7 +2,7 @@
 
 **Stargates** are main structure added by this mod.
 They can teleport you, your items and items thrown at it.
-> This page is mainly for Milky Way style gates.<br>
+> This page is mainly for **Milky Way** style gates.<br>
 > For general info see [Stargates (General)](Stargate-(General)).<br>
 > From 1.6 Orlin gates are available, see [here](Stargate-Orlin).
 
