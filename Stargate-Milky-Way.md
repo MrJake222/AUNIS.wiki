@@ -1,4 +1,4 @@
-# Stargate
+# Milky Way Stargate
 
 **Stargates** are main structure added by this mod.
 They can teleport you, your items and items thrown at it.
