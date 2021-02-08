@@ -22,5 +22,3 @@ They must be built as shown:
 ## Merging
 When the Stargate is built properly, the proper model is being rendered instead of plain blocks. 
 > [[images/stargate_merged.jpg]]
-<br>
-Now, You'll need to read It's address.
