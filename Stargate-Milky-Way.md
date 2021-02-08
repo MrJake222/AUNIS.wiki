@@ -7,13 +7,16 @@ They can teleport you, your items and items thrown at it.
 > From 1.6 Orlin gates are available, see [here](Stargate-Orlin).
 
 ## Building
-**Stargates** are big multiblock structures that consists of(Default small variant):
+**Stargates** are big multiblock structures that consists of (default small variant):
 * 8 *Stargate Ring Blocks*
 * 9 *Stargate Chevron Blocks*
 * 1 *Stargate Base Block*
 
+> [[images/stargate_milkyway_cost.jpg]]<br>
+> Check out live version [here](https://mrjake222.github.io/AUNIS-pages/recipes/recipes.html?aunis%3Astargate_milkyway_ring_block=8&aunis%3Astargate_milkyway_base_block=1&aunis%3Astargate_milkyway_chevron_block=9&search=)
+
 They must be built as shown:
-> [[images/stargate_pattern_new.jpg]]<br>
+> [[images/stargate_milkyway_pattern.jpg]]<br>
 > As of *1.7*, this is the new default pattern(**Small** and **Medium**). For old one(aka **Large**), see [here](images/stargate_pattern.jpg).
 
 ## Merging
