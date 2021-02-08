@@ -10,6 +10,7 @@
 ## Stargates
 * [Stargates (General)](Stargate-(General))
 * [Stargate (Milky Way)](Stargate-Milky-Way)
+* [Stargate (Universe)](Stargate-Universe)
 * [Stargate (Orlin)](Stargate-Orlin)
 * [Dial Home Device (DHD)](Dial-Home-Device-(DHD))
 * [Beamers](Beamers)
