@@ -13,7 +13,7 @@ They can teleport you, your items and items thrown at it.
 * 1 *Stargate Base Block*
 
 > [[images/stargate_milkyway_cost.jpg]]<br>
-> Check out live version [here](https://mrjake222.github.io/AUNIS-pages/recipes/recipes.html?aunis%3Astargate_milkyway_ring_block=8&aunis%3Astargate_milkyway_base_block=1&aunis%3Astargate_milkyway_chevron_block=9&search=)
+> Check out live version [here](https://mrjake222.github.io/AUNIS-pages/recipes/recipes.html?aunis%3Astargate_milkyway_ring_block=8&aunis%3Astargate_milkyway_base_block=1&aunis%3Astargate_milkyway_chevron_block=9&search=stargate)
 
 They must be built as shown:
 > [[images/stargate_milkyway_pattern.jpg]]<br>
